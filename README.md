@@ -163,7 +163,7 @@ aws configure list
 ## Clone the Repo
 
 ```bash
-git clone https://github.com/harishnshetty/logging-EFK-AWS-EKS-Project.git
+git clone https://github.com/pramodprasannakumar/logging-EFK-AWS-EKS-Project.git
 cd logging-EFK-AWS-EKS-Project
 ```
 
