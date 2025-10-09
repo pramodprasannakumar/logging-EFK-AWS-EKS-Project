@@ -7,7 +7,7 @@ metadata:
   version: "1.33"
   tags:
     owner: PramodPrasanna
-    bu: hns
+    bu: ppp
     environment: prod
     project: efk-logging
 
@@ -21,7 +21,7 @@ iam:
 
 managedNodeGroups:
   - name: Worker-Node-Group
-    instanceType: t3.large
+    instanceType: t3.medium
     minSize: 3
     maxSize: 5
     privateNetworking: true
